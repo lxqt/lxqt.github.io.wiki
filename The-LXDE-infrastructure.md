@@ -1,4 +1,4 @@
-## Drake (pootle.lxde.org)
+## pootle.lxde.org ("drake")
 
 - Pootle
 - Discourse
